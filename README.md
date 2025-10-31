@@ -1,8 +1,5 @@
 # 🍲 Culture-Chef – AI Meets Human Taste
 
-**Hackathon:** AI vs H.I. – A Global Hackathon by CS Girlies  
-**Track:** The Creative Strand  
-
 ## ✨ Overview
 Culture-Chef is an AI-powered recipe generator that brings together **machine intelligence** and **human creativity** to craft personalized, culturally-inspired dishes. 
 
@@ -22,11 +19,5 @@ Culture-Chef is an AI-powered recipe generator that brings together **machine in
 ## 💡 Inspiration
 We wanted to create an app that doesn't just *automate* cooking but makes it fun, cultural, and creative—keeping the **human touch** alive in every dish.
 
-## 📹 Demo
-https://youtu.be/4anyOPTsd0Q
 
-## ✅ Setup Instructions
-1. Clone this repo:
-   ```bash
-   git clone https://github.com/shruti-2517/Culture-Chef.git
-   cd culture-chef
+
